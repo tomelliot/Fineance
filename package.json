@@ -18,7 +18,7 @@
     "embla-carousel-react": "^8.6.0",
     "lucide-react": "^0.555.0",
     "mcp-handler": "^1.0.2",
-    "next": "^16.0.3",
+    "next": "16.0.10",
     "next-plausible": "^3.12.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
